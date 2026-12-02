@@ -1,0 +1,31 @@
+Package: rstudioScriptGuard
+Title: Privacy-Hardened Live RStudio Bridge and Deterministic Anti-Slop Linter for MCP AI Agents
+Version: 1.0.0
+Authors@R: person("Raul", "Flores Cartes", email = "143237045+RFLORESCARTES@users.noreply.github.com", role = c("aut", "cre"))
+Description: An open-source Model Context Protocol (MCP) server bridging live interactive RStudio sessions with LLM agents (Antigravity, Claude Code, Codex, Cursor). Enforces clinical data privacy (Ley 21.719 / HIPAA-grade deterministic PII/RUN masking and cell-level k-anonymity for n < 10) and prevents AI slop in R code generation using an AST-based deterministic biostatistics linter.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Collate:
+    'antislop_linter.R'
+    'privacy_filter.R'
+    'rstudio_bridge.R'
+    'server_mcp.R'
+Imports:
+    ellmer (>= 0.1.0),
+    btw (>= 1.0.0),
+    mcptools (>= 0.1.0),
+    rstudioapi (>= 0.16.0),
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    nanonext (>= 1.0.0),
+    S7,
+    arrow,
+    bit64,
+    tibble
+Config/testthat/edition: 3
+URL: https://github.com/RFLORESCARTES/rstudio-script-guard
+BugReports: https://github.com/RFLORESCARTES/rstudio-script-guard/issues
